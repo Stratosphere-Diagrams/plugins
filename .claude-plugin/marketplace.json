@@ -1,0 +1,15 @@
+{
+  "name": "stratosphere-diagrams-beta",
+  "owner": {
+    "name": "Stratosphere Diagrams",
+    "url": "https://stratospherediagrams.app"
+  },
+  "plugins": [
+    {
+      "name": "stratosphere-diagrams",
+      "source": "./claude",
+      "description": "Create and revise architecture diagrams with your agent, then review, edit and share in Stratosphere."
+    }
+  ],
+  "description": "Unreleased Stratosphere diagram workflow packages for local beta evaluation."
+}

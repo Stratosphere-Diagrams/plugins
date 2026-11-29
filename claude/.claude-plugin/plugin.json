@@ -1,0 +1,13 @@
+{
+  "name": "stratosphere-diagrams",
+  "version": "0.1.0-beta.1",
+  "description": "Create and revise architecture diagrams with your agent, then review, edit and share in Stratosphere.",
+  "homepage": "https://stratospherediagrams.app/connect",
+  "license": "MIT",
+  "author": {
+    "name": "Stratosphere Diagrams",
+    "url": "https://stratospherediagrams.app"
+  },
+  "displayName": "Stratosphere Diagrams",
+  "privacyPolicyUrl": "https://stratospherediagrams.app/privacy"
+}

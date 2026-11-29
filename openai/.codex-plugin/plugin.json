@@ -1,0 +1,40 @@
+{
+  "name": "stratosphere-diagrams",
+  "version": "0.1.0-beta.1",
+  "description": "Create and revise architecture diagrams with your agent, then review, edit and share in Stratosphere.",
+  "homepage": "https://stratospherediagrams.app/connect",
+  "license": "MIT",
+  "author": {
+    "name": "Stratosphere Diagrams",
+    "url": "https://stratospherediagrams.app"
+  },
+  "keywords": [
+    "architecture",
+    "diagrams",
+    "mcp"
+  ],
+  "interface": {
+    "displayName": "Stratosphere Diagrams",
+    "shortDescription": "Architecture from your agent",
+    "longDescription": "Design and document solutions as you build them. Create and revise cloud architecture diagrams, flowcharts, ERDs and C4 models with your AI agent. Use AWS, Azure, Google Cloud and major data, enterprise and AI platform services, then open the same saved diagram in Stratosphere to edit and share. A Stratosphere account is required. Your plan’s diagram limits and workspace permissions apply. Private inline previews depend on the agent; an editor link is always provided for a successful save.",
+    "developerName": "Stratosphere Diagrams",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://stratospherediagrams.app/connect",
+    "privacyPolicyURL": "https://stratospherediagrams.app/privacy",
+    "termsOfServiceURL": "https://stratospherediagrams.app/terms",
+    "defaultPrompt": [
+      "Create an Azure App Service and SQL architecture diagram in my personal Stratosphere workspace.",
+      "Read my Stratosphere diagram and add a queue for background jobs."
+    ],
+    "brandColor": "#7c3aed",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "supportURL": "https://stratospherediagrams.app/support"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,86 @@
+# Stratosphere Diagrams plugins
+
+Start with your agent. Create and revise architecture diagrams, flowcharts,
+ERDs and C4 models in a Stratosphere workspace, then open the same saved diagram
+in the visual editor to review, edit and share.
+
+**Beta source packages, version 0.1.0-beta.1. These are not approved or published
+Claude or OpenAI directory listings. Production OAuth activation and real-client
+acceptance are still pending. Installing this source package alone does not
+provide a working OAuth connection.** Check the [setup page](https://stratospherediagrams.app/connect)
+for the currently available connection methods.
+
+## Packages
+
+- [`claude/`](claude/): Claude plugin, remote MCP connector configuration and
+  diagram workflow skill for Claude chat, Cowork and Claude Code.
+- [`openai/`](openai/): native Codex-format plugin for the shared ChatGPT/Codex
+  directory, with diagram workflow skill and remote OAuth MCP configuration.
+- [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json): a
+  first-party beta marketplace pointing only to the Claude package.
+
+These packages contain no local server, executable hooks, credentials or
+Stratosphere application/backend source. Authentication and diagram operations
+are performed by the separately hosted Stratosphere service.
+
+## Local development installation
+
+In a checkout of this repository, validate the Claude package and marketplace:
+
+```sh
+claude plugin validate ./claude
+claude plugin validate .
+claude --plugin-dir ./claude
+```
+
+To test marketplace installation, use a separate Claude test profile:
+
+```sh
+claude plugin marketplace add .
+claude plugin install stratosphere-diagrams@stratosphere-diagrams-beta
+```
+
+Once the beta source repository is public, you can add its GitHub marketplace
+instead of the local checkout:
+
+```sh
+claude plugin marketplace add jdiekman/stratosphere-diagrams-plugins
+claude plugin install stratosphere-diagrams@stratosphere-diagrams-beta
+```
+
+This is a source-beta installation path, not an approved directory listing.
+Production OAuth readiness still depends on the activation and acceptance steps
+above.
+
+These commands update that profile. They demonstrate package installation,
+not remote account authorization. Follow [the Claude package guide](claude/README.md)
+for the connection steps and current beta limitations.
+
+For ChatGPT/Codex, use [`openai/`](openai/README.md) as the package root and
+include its hidden `.codex-plugin/` and `.mcp.json` files when creating a ZIP.
+Follow the host's current development installation flow. No public store listing
+URL is available yet.
+
+## Accounts, permissions and privacy
+
+A Stratosphere account is required. Existing plan diagram limits and workspace
+permissions apply. Creating diagrams through an external agent does not consume
+Stratosphere AI credits; the agent provider's charges are separate. Complete
+sign-in and consent in the browser, never by putting credentials into chat.
+Private diagrams remain private unless separately shared in Stratosphere.
+Inline previews depend on the host; saved editor links are the fallback.
+
+- [Setup and availability](https://stratospherediagrams.app/connect)
+- [Support](https://stratospherediagrams.app/support)
+- [Privacy](https://stratospherediagrams.app/privacy)
+- [Terms](https://stratospherediagrams.app/terms)
+- Support email: support@stratospherediagrams.app
+
+## License
+
+Plugin manifests, configuration, skills and documentation are available under
+the [MIT license](LICENSE). Stratosphere logo/icon files have separate
+[brand-asset terms](BRAND-ASSETS.md): unchanged redistribution with the package
+and display identifying the integration are allowed, while branding and
+trademark rights remain reserved. No endorsement or directory approval is implied.
+These permissions do not license the application, backend or hosted service.
