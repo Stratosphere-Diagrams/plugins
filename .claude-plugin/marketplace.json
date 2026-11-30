@@ -8,7 +8,8 @@
     {
       "name": "stratosphere-diagrams",
       "source": "./claude",
-      "description": "Create and revise architecture diagrams with your agent, then review, edit and share in Stratosphere."
+      "description": "Create and revise architecture diagrams with your agent, then review, edit and share in Stratosphere.",
+      "version": "0.1.0-beta.2"
     }
   ],
   "description": "Unreleased Stratosphere diagram workflow packages for local beta evaluation."

@@ -1,5 +1,7 @@
 # Stratosphere Diagrams for Claude
 
+Package version: **0.1.0-beta.2**.
+
 Start with your agent. Create and revise architecture diagrams, flowcharts, ERDs and C4 models in your Stratosphere workspace, then use the existing visual editor to review, edit and share them.
 
 This is an **unreleased beta package**, not an approved or published directory listing. Its OAuth endpoint must be deployed and pass client acceptance before public installation is offered. The package bundles a remote MCP connection and a diagram workflow skill. It has no local server, executable hooks or terminal-only components.

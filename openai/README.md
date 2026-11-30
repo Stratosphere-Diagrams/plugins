@@ -1,10 +1,14 @@
 # Stratosphere Diagrams for ChatGPT and Codex
 
+Package version: **0.1.0-beta.2**.
+
 Start with your agent. Create and revise architecture diagrams, flowcharts, ERDs and C4 models, then open the same saved diagram in Stratosphere to review, edit and share.
 
 This is an **unreleased beta package**, not an approved or published directory listing. Its OAuth endpoint must be deployed and pass client acceptance before public installation is offered. See the parent distribution README and the setup page for current availability when testing this source checkout.
 
 The native Codex-format package has `.codex-plugin/plugin.json`, `.mcp.json`, a diagram workflow skill and brand assets. This format supports the shared ChatGPT/Codex directory. Its MCP configuration declares browser OAuth with dynamic client registration and diagram read/write scopes. It runs no local server or lifecycle hooks. Account authorization happens through the remote MCP service; the package contains no credentials. A Stratosphere account is required. Existing diagram limits and workspace permissions apply. External-agent creation does not use Stratosphere AI credits; the provider's charges are separate.
+
+The square 512 × 512 `assets/icon.png` is used for both the directory logo and composer icon. The wide `assets/logo.png` wordmark is retained for other brand uses and must not be selected as a directory icon.
 
 ## Development installation
 
