@@ -42,11 +42,10 @@ claude plugin marketplace add .
 claude plugin install stratosphere-diagrams@stratosphere-diagrams-beta
 ```
 
-Once the beta source repository is public, you can add its GitHub marketplace
-instead of the local checkout:
+You can add the public GitHub marketplace instead of the local checkout:
 
 ```sh
-claude plugin marketplace add jdiekman/stratosphere-diagrams-plugins
+claude plugin marketplace add Stratosphere-Diagrams/plugins
 claude plugin install stratosphere-diagrams@stratosphere-diagrams-beta
 ```
 

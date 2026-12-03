@@ -22,11 +22,10 @@ claude plugin marketplace add .
 claude plugin install stratosphere-diagrams@stratosphere-diagrams-beta
 ```
 
-Once the beta source repository is public, the equivalent remote marketplace
-installation is:
+The equivalent remote marketplace installation is:
 
 ```sh
-claude plugin marketplace add jdiekman/stratosphere-diagrams-plugins
+claude plugin marketplace add Stratosphere-Diagrams/plugins
 claude plugin install stratosphere-diagrams@stratosphere-diagrams-beta
 ```
 
