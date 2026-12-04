@@ -1,10 +1,10 @@
 # Stratosphere Diagrams for Claude
 
-Package version: **0.1.0-beta.3**.
+Package version: **0.1.0-beta.4**.
 
 Start with your agent. Create and revise architecture diagrams, flowcharts, ERDs and C4 models in your Stratosphere workspace, then use the existing visual editor to review, edit and share them.
 
-This is an **unreleased beta package**, not an approved or published directory listing. Its OAuth endpoint must be deployed and pass client acceptance before public installation is offered. The package bundles a remote MCP connection and a diagram workflow skill. It has no local server, executable hooks or terminal-only components.
+This is a **beta package**, not an approved or published directory listing. Its production OAuth endpoint is deployed; directory review is pending. The package bundles a remote MCP connection and a diagram workflow skill. It has no local server, executable hooks or terminal-only components.
 
 ## Development installation
 
@@ -29,11 +29,10 @@ claude plugin marketplace add Stratosphere-Diagrams/plugins
 claude plugin install stratosphere-diagrams@stratosphere-diagrams-beta
 ```
 
-This source-beta path is separate from directory approval and production OAuth
-activation.
+This source-beta path is separate from directory approval.
 
-These commands install the package in that profile; they do not prove that the
-hosted connector is ready. Check the [setup page](https://stratospherediagrams.app/connect)
+These commands install the package in that profile; they do not connect an
+account. Check the [setup page](https://stratospherediagrams.app/connect)
 for current availability before connecting. Directory installation instructions
 will be added after an approved listing exists.
 
@@ -51,7 +50,7 @@ Terms: https://stratospherediagrams.app/terms
 
 Support: support@stratospherediagrams.app
 
-Directory review remains pending. The marketplace and plugin can be tested locally; source availability does not imply a working hosted connection.
+Directory review remains pending. The marketplace and plugin can be tested locally; source availability is not a directory listing.
 
 ## License
 
