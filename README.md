@@ -4,10 +4,10 @@ Start with your agent. Create and revise architecture diagrams, flowcharts,
 ERDs and C4 models in a Stratosphere workspace, then open the same saved diagram
 in the visual editor to review, edit and share.
 
-**Beta source packages, version 0.1.0-beta.3. These are not approved or published
-Claude or OpenAI directory listings. Production OAuth activation and real-client
-acceptance are still pending. Installing this source package alone does not
-provide a working OAuth connection.** Check the [setup page](https://stratospherediagrams.app/connect)
+**Beta source packages, version 0.1.0-beta.4. These are not approved or published
+Claude or OpenAI directory listings. The production OAuth endpoint is deployed;
+directory review is pending. Installing this source package alone does not
+connect an account.** Check the [setup page](https://stratospherediagrams.app/connect)
 for the currently available connection methods.
 
 ## Packages
@@ -23,7 +23,7 @@ These packages contain no local server, executable hooks, credentials or
 Stratosphere application/backend source. Authentication and diagram operations
 are performed by the separately hosted Stratosphere service.
 
-Version `0.1.0-beta.3` moves the Claude plugin's icon to `claude/.claude-plugin/icon.png` and removes the unused wordmark from the Claude package, as the Claude plugin directory requires. The OpenAI package still uses the square 512 × 512 icon as its directory logo and composer icon and keeps the wide wordmark for other brand uses. No hosted-service behavior changes in this package revision.
+Version `0.1.0-beta.4` updates the diagram workflow skill and listing description to match the production service: additions use the dedicated `add-diagram-elements` tool, board deletion and complete resets stay in the web app, and connector legends are derived from connector types. Version `0.1.0-beta.3` moved the Claude plugin's icon to `claude/.claude-plugin/icon.png` and removed the unused wordmark from the Claude package, as the Claude plugin directory requires. The OpenAI package still uses the square 512 × 512 icon as its directory logo and composer icon and keeps the wide wordmark for other brand uses.
 
 ## Local development installation
 
@@ -50,8 +50,6 @@ claude plugin install stratosphere-diagrams@stratosphere-diagrams-beta
 ```
 
 This is a source-beta installation path, not an approved directory listing.
-Production OAuth readiness still depends on the activation and acceptance steps
-above.
 
 These commands update that profile. They demonstrate package installation,
 not remote account authorization. Follow [the Claude package guide](claude/README.md)
