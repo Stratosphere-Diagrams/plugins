@@ -3,11 +3,11 @@
 Copyright 2026 Stratosphere Diagrams. All rights reserved except for the
 limited permission below.
 
-The Stratosphere logo and icon in `assets/` are not covered by the MIT license.
-You may redistribute these image files unchanged as part of this plugin
-package and display them to identify the Stratosphere integration in a plugin
+The Stratosphere icon at `.claude-plugin/icon.png` is not covered by the MIT
+license. You may redistribute this image file unchanged as part of this plugin
+package and display it to identify the Stratosphere integration in a plugin
 host, directory listing, installation guide or demonstration of this package.
-Preserve this notice when redistributing them. Resizing for display is allowed;
+Preserve this notice when redistributing it. Resizing for display is allowed;
 altering the artwork or distributing it as a standalone asset collection is not.
 
 This limited copyright permission does not grant trademark rights or permission

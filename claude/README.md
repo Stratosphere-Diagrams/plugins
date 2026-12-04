@@ -1,6 +1,6 @@
 # Stratosphere Diagrams for Claude
 
-Package version: **0.1.0-beta.2**.
+Package version: **0.1.0-beta.3**.
 
 Start with your agent. Create and revise architecture diagrams, flowcharts, ERDs and C4 models in your Stratosphere workspace, then use the existing visual editor to review, edit and share them.
 
@@ -56,7 +56,7 @@ Directory review remains pending. The marketplace and plugin can be tested local
 ## License
 
 The package's manifests, configuration, skills and documentation are available
-under the [MIT license](LICENSE). The Stratosphere logo and icon have separate
+under the [MIT license](LICENSE). The Stratosphere icon has separate
 [brand-asset terms](BRAND-ASSETS.md) permitting unchanged redistribution with
 this package and display to identify the integration. Trademark rights are
 reserved; no endorsement or directory approval is implied. This package does

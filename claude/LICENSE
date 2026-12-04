@@ -21,6 +21,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Scope: this license covers this plugin package's manifests, configuration,
-skills and documentation. The image files in assets/ are excluded and are
-covered by BRAND-ASSETS.md. It does not license the Stratosphere application,
+skills and documentation. The icon at .claude-plugin/icon.png is excluded and
+is covered by BRAND-ASSETS.md. It does not license the Stratosphere application,
 backend or hosted service.
