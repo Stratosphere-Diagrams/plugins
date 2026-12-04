@@ -4,7 +4,7 @@ Start with your agent. Create and revise architecture diagrams, flowcharts,
 ERDs and C4 models in a Stratosphere workspace, then open the same saved diagram
 in the visual editor to review, edit and share.
 
-**Beta source packages, version 0.1.0-beta.2. These are not approved or published
+**Beta source packages, version 0.1.0-beta.3. These are not approved or published
 Claude or OpenAI directory listings. Production OAuth activation and real-client
 acceptance are still pending. Installing this source package alone does not
 provide a working OAuth connection.** Check the [setup page](https://stratospherediagrams.app/connect)
@@ -23,7 +23,7 @@ These packages contain no local server, executable hooks, credentials or
 Stratosphere application/backend source. Authentication and diagram operations
 are performed by the separately hosted Stratosphere service.
 
-Version `0.1.0-beta.2` uses the existing square 512 × 512 icon as the OpenAI directory logo and composer icon. The wide wordmark remains available for other brand uses. No hosted-service behavior changes in this package revision.
+Version `0.1.0-beta.3` moves the Claude plugin's icon to `claude/.claude-plugin/icon.png` and removes the unused wordmark from the Claude package, as the Claude plugin directory requires. The OpenAI package still uses the square 512 × 512 icon as its directory logo and composer icon and keeps the wide wordmark for other brand uses. No hosted-service behavior changes in this package revision.
 
 ## Local development installation
 

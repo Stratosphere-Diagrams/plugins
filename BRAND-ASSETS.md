@@ -3,7 +3,7 @@
 Copyright 2026 Stratosphere Diagrams. All rights reserved except for the
 limited permission below.
 
-The Stratosphere logo and icon in `claude/assets/` and `openai/assets/` are not covered by the MIT license.
+The Stratosphere icon at `claude/.claude-plugin/icon.png` and the logo and icon in `openai/assets/` are not covered by the MIT license.
 You may redistribute these image files unchanged as part of this plugin
 package and display them to identify the Stratosphere integration in a plugin
 host, directory listing, installation guide or demonstration of this package.
