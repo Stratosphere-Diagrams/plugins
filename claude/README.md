@@ -1,6 +1,6 @@
 # Stratosphere Diagrams for Claude
 
-Package version: **0.1.0-beta.4**.
+Package version: **0.1.0-beta.5**.
 
 Start with your agent. Create and revise architecture diagrams, flowcharts, ERDs and C4 models in your Stratosphere workspace, then use the existing visual editor to review, edit and share them.
 
