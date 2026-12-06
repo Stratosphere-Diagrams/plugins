@@ -21,6 +21,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Scope: this license covers this repository's plugin manifests, configuration,
-skills and documentation. The image files at claude/.claude-plugin/icon.png and
-in openai/assets/ are excluded and are covered by BRAND-ASSETS.md. It does not license the Stratosphere application,
+skills and documentation. The Stratosphere image files bundled with the Claude
+and OpenAI packages are excluded and are covered by BRAND-ASSETS.md. It does not license the Stratosphere application,
 backend or hosted service.

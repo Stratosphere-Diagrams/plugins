@@ -3,7 +3,7 @@
 Copyright 2026 Stratosphere Diagrams. All rights reserved except for the
 limited permission below.
 
-The Stratosphere icon at `.claude-plugin/icon.png` is not covered by the MIT
+The Stratosphere icon bundled with this package is not covered by the MIT
 license. You may redistribute this image file unchanged as part of this plugin
 package and display it to identify the Stratosphere integration in a plugin
 host, directory listing, installation guide or demonstration of this package.

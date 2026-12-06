@@ -4,7 +4,7 @@ Start with your agent. Create and revise architecture diagrams, flowcharts,
 ERDs and C4 models in a Stratosphere workspace, then open the same saved diagram
 in the visual editor to review, edit and share.
 
-**Beta source packages, version 0.1.0-beta.4. These are not approved or published
+**Beta source packages, version 0.1.0-beta.5. These are not approved or published
 Claude or OpenAI directory listings. The production OAuth endpoint is deployed;
 directory review is pending. Installing this source package alone does not
 connect an account.** Check the [setup page](https://stratospherediagrams.app/connect)
@@ -23,7 +23,7 @@ These packages contain no local server, executable hooks, credentials or
 Stratosphere application/backend source. Authentication and diagram operations
 are performed by the separately hosted Stratosphere service.
 
-Version `0.1.0-beta.4` updates the diagram workflow skill and listing description to match the production service: additions use the dedicated `add-diagram-elements` tool, board deletion and complete resets stay in the web app, and connector legends are derived from connector types. Version `0.1.0-beta.3` moved the Claude plugin's icon to `claude/.claude-plugin/icon.png` and removed the unused wordmark from the Claude package, as the Claude plugin directory requires. The OpenAI package still uses the square 512 × 512 icon as its directory logo and composer icon and keeps the wide wordmark for other brand uses.
+Version `0.1.0-beta.5` describes the Claude package's icon in words in its licence and brand notices, because the Claude plugin directory does not allow a bundled image's path to be written out in package text. Version `0.1.0-beta.4` updated the diagram workflow skill and listing description to match the production service: additions use the dedicated `add-diagram-elements` tool, board deletion and complete resets stay in the web app, and connector legends are derived from connector types. Version `0.1.0-beta.3` moved the Claude plugin's icon into the package's manifest folder and removed the unused wordmark from the Claude package, as the Claude plugin directory requires. The OpenAI package still uses the square 512 × 512 icon as its directory logo and composer icon and keeps the wide wordmark for other brand uses.
 
 ## Local development installation
 
