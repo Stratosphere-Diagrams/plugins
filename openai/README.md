@@ -1,6 +1,6 @@
 # Stratosphere Diagrams for ChatGPT and Codex
 
-Package version: **0.1.0-beta.6**.
+Package version: **0.1.0-beta.7**.
 
 Start with your agent. Create and revise architecture diagrams, flowcharts, ERDs and C4 models, then open the same saved diagram in Stratosphere to review, edit and share.
 

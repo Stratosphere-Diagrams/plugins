@@ -5,7 +5,7 @@ description: Create, read, revise and preview saved Stratosphere architecture di
 
 # Stratosphere diagrams
 
-Use the connected Stratosphere tools to work on the user's saved diagrams. If the tools are unavailable or require authentication, direct the user to the host's connection settings or https://stratospherediagrams.app/connect. Never ask for a password, connection key or token in chat. Installing the package alone does not establish account access. If the host reports that the connector is still connecting or a tool is unavailable, stop the edit workflow and explain how to reconnect or start a fresh session. Do not loop on the same call or substitute a whole-document replacement. Once connected, read the saved diagram and its current revision before continuing.
+Use the connected Stratosphere tools to work on the user's saved diagrams. If the tools are unavailable or require authentication, direct the user to the host's connector list or the Connect page on the Stratosphere website. Never ask the user to paste sign-in details in chat. Adding the package alone does not establish account access. If the host reports that the connector is still connecting or a tool is unavailable, stop the edit workflow and explain how to reconnect or start a fresh session. Do not loop on the same call or substitute a whole-document replacement. Once connected, read the saved diagram and its current revision before continuing.
 
 ## Create a diagram
 
@@ -43,7 +43,7 @@ External-agent diagram creation does not debit Stratosphere AI credits. Existing
 
 ## Delete or reset a board
 
-Board deletion and complete resets are web-only. Give the user the trusted `manageBoardsUrl` returned by the tool or the My Diagrams URL in its description; for the production service use https://stratospherediagrams.app/dashboard. Tell them to select the board's Delete action and confirm in the web app. Do not perform deletion through another endpoint or browser automation.
+Board deletion and complete resets are web-only. Give the user the trusted `manageBoardsUrl` returned by the tool or the My Diagrams address in its description. Tell them to select the board's Delete action and confirm in the web app. Do not perform deletion through another endpoint or browser automation.
 
 When the board allowance is full, offer the returned management and billing links. Never delete, clear, or repurpose an existing board as a workaround for the limit, including removing its elements across multiple calls or replacing it with an unrelated diagram. Ordinary edits and removal of individual elements remain supported. A `board_reset_requires_web` error is final for that reset request: give the web link instead of retrying through another tool.
 
