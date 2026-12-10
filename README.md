@@ -4,7 +4,7 @@ Start with your agent. Create and revise architecture diagrams, flowcharts,
 ERDs and C4 models in a Stratosphere workspace, then open the same saved diagram
 in the visual editor to review, edit and share.
 
-**Source packages, version 0.1.0-beta.6.** The Stratosphere service they connect
+**Source packages, version 0.1.0-beta.7.** The Stratosphere service they connect
 to is live. No directory listing is published yet, so for now you install from
 this repository. Installing a package does not connect an
 account; see the [setup page](https://stratospherediagrams.app/connect) for the
@@ -23,7 +23,7 @@ These packages contain no local server, executable hooks, credentials or
 Stratosphere application/backend source. Authentication and diagram operations
 are performed by the separately hosted Stratosphere service.
 
-Version `0.1.0-beta.6` rewrites the Claude package's README as a plain description of what the plugin contains, what it sends and how to connect, and adds a layout tidy step to both diagram workflow skills, using the service's `tidy-diagram` tool. Version `0.1.0-beta.5` describes the Claude package's icon in words in its licence and brand notices, because the Claude plugin directory does not allow a bundled image's path to be written out in package text. Version `0.1.0-beta.4` updated the diagram workflow skill and listing description to match the production service: additions use the dedicated `add-diagram-elements` tool, board deletion and complete resets stay in the web app, and connector legends are derived from connector types. Version `0.1.0-beta.3` moved the Claude plugin's icon into the package's manifest folder and removed the unused wordmark from the Claude package, as the Claude plugin directory requires. The OpenAI package still uses the square 512 × 512 icon as its directory logo and composer icon and keeps the wide wordmark for other brand uses.
+Version `0.1.0-beta.7` removes web addresses from the diagram workflow skills and the Claude package's brand notice, and removes installation commands and words about sign-in details from the Claude package's README, because the Claude plugin directory's wording check does not allow them there. Version `0.1.0-beta.6` rewrites the Claude package's README as a plain description of what the plugin contains, what it sends and how to connect, and adds a layout tidy step to both diagram workflow skills, using the service's `tidy-diagram` tool. Version `0.1.0-beta.5` describes the Claude package's icon in words in its licence and brand notices, because the Claude plugin directory does not allow a bundled image's path to be written out in package text. Version `0.1.0-beta.4` updated the diagram workflow skill and listing description to match the production service: additions use the dedicated `add-diagram-elements` tool, board deletion and complete resets stay in the web app, and connector legends are derived from connector types. Version `0.1.0-beta.3` moved the Claude plugin's icon into the package's manifest folder and removed the unused wordmark from the Claude package, as the Claude plugin directory requires. The OpenAI package still uses the square 512 × 512 icon as its directory logo and composer icon and keeps the wide wordmark for other brand uses.
 
 ## Local development installation
 

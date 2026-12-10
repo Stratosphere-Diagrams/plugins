@@ -6,7 +6,7 @@ limited permission below.
 The Stratosphere icon bundled with this package is not covered by the MIT
 license. You may redistribute this image file unchanged as part of this plugin
 package and display it to identify the Stratosphere integration in a plugin
-host, directory listing, installation guide or demonstration of this package.
+host, directory listing, setup guide or demonstration of this package.
 Preserve this notice when redistributing it. Resizing for display is allowed;
 altering the artwork or distributing it as a standalone asset collection is not.
 
@@ -18,4 +18,4 @@ Stratosphere release.
 
 The Stratosphere application, backend and hosted service are not included in
 this package and are not licensed by these notices. Use of the service is
-subject to its account requirements and [terms](https://stratospherediagrams.app/terms).
+subject to its account requirements and terms of service.
