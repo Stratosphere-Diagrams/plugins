@@ -29,6 +29,12 @@ Keep `update-diagram` for deliberate whole-document/model replacement, preservin
 
 Batch related changes from the user's request into one atomic call within the tool's limits. Once the requested scope and destination are clear and authorized, proceed without asking for another conversational confirmation. Clarify ambiguous destinations or changes before saving. Respect the host's tool approvals; choosing the additive tool does not guarantee approval-free execution.
 
+## Tidy the layout
+
+When the user asks to tidy, clean up, re-arrange or improve the layout of a saved cloud architecture, system architecture or ERD diagram, call `tidy-diagram` once with `diagramId` and the exact `expectedUpdatedAt` from the read. The server arranges elements inside their boundaries, resizes boundaries and reroutes connectors. Do not compute coordinates or routes yourself, and do not rebuild the layout with `update-diagram`. Leave `direction` and `spacing` unset unless the user asks for a particular flow or density.
+
+Elements, nesting, labels and connections are kept. Hand-placed positions and manual connector routes are replaced; tell the user the previous layout remains in the diagram's version history. If `layoutCheck.changed` is false, the layout was already clear and nothing was saved: say so rather than retrying. Use `edit-diagram` afterwards for specific adjustments the user still wants. If the tool is unavailable or returns `unsupported_diagram_type`, point the user to the Layout action in the Stratosphere editor.
+
 ## Show the result
 
 Use the tool's returned saved ID, `updatedAt`, `url` and `previewStatus`. `preview-diagram` reads the current saved diagram; it does not publish it. Supported MCP Apps hosts may show the private preview. If the preview is unavailable or the host cannot display it, give a short description and the returned editor link. Say when the diagram saved successfully but its preview did not load. Do not claim an artifact, export or public share link was created unless a tool actually produced it.
