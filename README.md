@@ -4,11 +4,11 @@ Start with your agent. Create and revise architecture diagrams, flowcharts,
 ERDs and C4 models in a Stratosphere workspace, then open the same saved diagram
 in the visual editor to review, edit and share.
 
-**Source packages, version 0.1.0-beta.7.** The Stratosphere service they connect
-to is live. No directory listing is published yet, so for now you install from
-this repository. Installing a package does not connect an
-account; see the [setup page](https://stratospherediagrams.app/connect) for the
-connection steps.
+**Source packages, version 0.1.0-beta.7.** The Claude plugin is published in the
+Claude plugin directory: in Claude, open Plugins and search for Stratosphere
+Diagrams. You can also install from this repository, as described below. Adding
+a package does not connect an account; see the
+[setup page](https://stratospherediagrams.app/connect) for the connection steps.
 
 ## Packages
 
@@ -55,8 +55,7 @@ for the connection steps.
 
 For ChatGPT/Codex, use [`openai/`](openai/README.md) as the package root and
 include its hidden `.codex-plugin/` and `.mcp.json` files when creating a ZIP.
-Follow the host's current development installation flow. No public store listing
-URL is available yet.
+Follow the host's current development installation flow.
 
 ## Accounts, permissions and privacy
 
