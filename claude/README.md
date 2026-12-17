@@ -1,6 +1,6 @@
 # Stratosphere Diagrams for Claude
 
-Package version: **0.1.0-beta.7**.
+Package version: **0.1.0-beta.8**.
 
 Draw cloud architecture diagrams with Claude and keep them current. Claude creates and revises architecture diagrams, flowcharts, ERDs and C4 models in your Stratosphere workspace. Each one is saved as an editable diagram that you can open in the Stratosphere editor to review, change, share and export.
 

@@ -1,13 +1,28 @@
 {
   "name": "stratosphere-diagrams",
-  "version": "0.1.0-beta.7",
+  "version": "0.1.0-beta.8",
   "description": "Draw cloud architecture diagrams with your agent and keep them current. Edit, share and export the same diagram in Stratosphere.",
   "homepage": "https://stratospherediagrams.app/connect",
   "license": "MIT",
+  "keywords": [
+    "diagrams",
+    "architecture",
+    "cloud-architecture",
+    "system-design",
+    "aws",
+    "azure",
+    "google-cloud",
+    "c4-model",
+    "erd",
+    "flowchart"
+  ],
   "author": {
     "name": "Stratosphere Diagrams",
     "url": "https://stratospherediagrams.app"
   },
   "displayName": "Stratosphere Diagrams",
-  "privacyPolicyUrl": "https://stratospherediagrams.app/privacy"
+  "privacyPolicyUrl": "https://stratospherediagrams.app/privacy",
+  "termsOfServiceUrl": "https://stratospherediagrams.app/terms",
+  "supportUrl": "https://stratospherediagrams.app/support",
+  "documentationUrl": "https://stratospherediagrams.app/connect"
 }
